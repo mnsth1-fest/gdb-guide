@@ -1,0 +1,7 @@
+include ~/.nano/*.nanorc
+set tabsize 4
+set autoindent
+set linenumbers
+set constantshow
+set softwrap
+set smarthome
